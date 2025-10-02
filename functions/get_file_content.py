@@ -20,4 +20,4 @@ def get_file_content(working_directory, file_path):
             else:
                 return text
     except Exception as e:
-        print(f"Error: {e}")
+        return f"Error: {e}"
